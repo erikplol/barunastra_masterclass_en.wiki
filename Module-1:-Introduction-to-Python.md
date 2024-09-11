@@ -1,28 +1,28 @@
 ## Table of Contents
 
-- [Python Programming Language Urgency](#python-programming-language-urgency)
+- [The Urgency of Python Programming Language](#the-urgency-of-python-programming-language)
 - [Installation on Windows](#installation-on-windows)
-- [Python Basic Rules](#python-basic-rules)
-+ [Statement Writing](#statement-writing)
-+ [String Writing](#string-writing)
-+ [Case Writing](#case-writing)
-+ [Program Block Writing](#program-block-writing)
-+ [How to Write Comments](#how-to-write-comments)
+- [Basic Python Rules](#basic-python-rules)
+    + [Statement Writing](#statement-writing)
+    + [String Writing](#string-writing)
+    + [Case Writing](#case-writing)
+    + [Program Block Writing](#program-block-writing)
+    + [How to Write Comments](#how-to-write-comments)
 - [Variables and Data Types](#variables-and-data-types)
-+ [Variable Writing Format](#variable-writing-format)
-+ [Variable Writing Rules](#variable-writing-rules)
-+ [Deleting Variables](#deleting-variables)
-+ [Types Data](#data-type)
-+ [Types of Data Types](#types-of-data-types)
-+ [Data Type Conversion](#data-type-conversion)
+    + [Variable Writing Format](#variable-writing-format)
+    + [Variable Writing Rules](#variable-writing-rules)
+    + [Deleting Variables](#deleting-variables)
+    + [Data Types](#data-types)
+    + [Types of Data Types](#types-of-data-types)
+    + [Data Type Conversion](#data-type-conversion)
 - [Input and Output](#input-and-output)
 - [Operator](#operator)
-+ [Arithmetic Operators](#arithmetic-operators)
-+ [Assignment Operators](#assignment-operators)
-+ [Comparison Operators](#comparison-operators)
-+ [Logical Operators](#logical-operators)
-+ [Bitwise Operators](#bitwise-operators)
-+ [Ternary Operators](#ternary-operators)
+    + [Arithmetic Operators](#arithmetic-operators)
+    + [Assignment Operators](#assignment-operators)
+    + [Comparison Operators](#comparison-operators)
+    + [Logical Operators](#logical-operators)
+    + [Bitwise Operators](#bitwise-operators)
+    + [Ternary Operators](#ternary-operators)
 
 ## The Urgency of Python Programming Language
 
@@ -47,23 +47,23 @@ This language is used for:
 - Python has a simple syntax that is similar to English.
 - Python has a syntax that allows developers to write programs with fewer lines than some other programming languages.
 - Python runs on an interpreter system, which means that code can be executed as soon as it is written. This means that prototyping can be done very quickly.
-- Python can be treated in a procedural, object-oriented or functional way.
+- Python can be treated as procedural, object-oriented, or functional.
 
 ### Things to know
-- Python is designed to be easy to read, and has some similarities to English with mathematical influences.
+- Python is designed to be easy to read and has some similarities to English with mathematical influences.
 - Python uses new lines to complete a command, unlike other programming languages ​​that often use semicolons or brackets.
 - Python relies on indentation, using spaces, to define scope; such as the scope of loops, functions, and classes. Other programming languages ​​often use curly brackets for this purpose.
 
 ## Basic Python Rules
-Before we start coding there are some rules in the python programming language that we need to pay attention to.
+Before we start coding there are some rules in the Python programming language that we need to pay attention to.
 
 ### Writing Statements
-A statement is an instruction or command sentence that will be executed by the computer.
+A statement is an instruction or command sentence that the computer will execute.
 
 example:
 ```python
 print("Hello World")
-hari = "tuesday"
+day = "Tuesday"
 ```
 
 Writing one statement does not end with a semicolon.
@@ -74,10 +74,10 @@ example:
 print("Hello"); print("World")
 day = "Monday"; year = 2024
 ```
-Although it is not recommended to write more than one statement in one line. Because it will be difficult to read.
+However, writing more than one statement in one line is not recommended, because it will be difficult to read.
 
 ### Writing Strings
-A string is text or a collection of characters.
+A string is a text or a collection of characters.
 Strings in programming are usually written wrapped in quotation marks.
 Can use single or double quotation marks.
 
@@ -97,7 +97,7 @@ month = '''February'''
 ### Writing Case
 Case is a way of writing uppercase and lowercase letters in identifiers such as variables, functions, or file names.
 
-Writing syntax in Python is case sensitive, meaning that uppercase and lowercase letters are considered different.
+Writing syntax in Python is case-sensitive, meaning that uppercase and lowercase letters are considered different.
 example:
 ```python
 title = "Learn Python Basics"
@@ -124,13 +124,13 @@ correct example:
 ```python
 ## if branching block
 if username == 'CSSMoRa':
-print("Welcome Adminn")
+print("Welcome Admin")
 
 ## for branching block
 for i in range(10):
 print i
 ```
-there are several types of blocks in python, namely
+there are several types of blocks in Python, namely
 * Branching Block
 * Loop Block
 * Function Block
@@ -160,16 +160,16 @@ While triple quotation marks are usually used to write documentation.
 example:
 ```python
 class Fence:
-"""fence class is used to create fence objects. Created just as an example"""
-def __init__(self, color, height, material):
-self.color = color
-self.height = height
-self.material = material
+    """fence class is used to create fence objects. Created just as an example"""
+    def __init__(self, color, height, material):
+        self.color = color
+        self.height = height
+        self.material = material
 
 ## Accessing class documentation
-print Pagar.__doc__
+print Fence.__doc__
 input('\npress [enter] to see class help (documentation): ')
-help(Pagar) # to see class documentation
+help(Fence) # to see class documentation
 ```
 ## Variables and Data Types
 A variable is a place to store data, while a data type is the type of data stored in a variable.
@@ -230,14 +230,14 @@ In general, primitive data types in python are divided into three types:
 - Number Data Types
 Number data types are divided into several types:
 
-+ int (Integer): whole numbers, for example 32, 22, 12, 10, etc.
-+ float: fractional numbers, for example 1.3, 4.2, 22.3, etc.
+    + int (Integer): whole numbers, for example 32, 22, 12, 10, etc.
+    + float: fractional numbers, for example 1.3, 4.2, 22.3, etc.
 
 - Text Data Types
 Text data types are divided into two types:
 
-+ Char: Characters, for example 'R'.
-+ String: Collection of characters, for example "I'm eating".
+    + Char: Characters, for example 'R'.
+    + String: Collection of characters, for example "I'm eating".
 
 Writing text data types must be enclosed in quotation marks. Can use single quotes ('...'), double ("..."), and triple quotes ('''...''' or """...""").
 
@@ -366,14 +366,14 @@ Operators are symbols used to express an operation or data manipulation. There a
 
 These operators are most often used in programming to perform basic operations or commonly called arithmetic operations.
 
-| Operator | Symbol |
-|-------------|--------|
-| Addition | + |
-| Subtraction | - |
-| Multiplication | * |
-| Division | / |
-| Remainder | % |
-| Exponentiation | ** |
+| Operator       | Symbol |
+|----------------|--------|
+| Addition       |    +   |
+| Subtraction    |    -   |
+| Multiplication |    *   |
+| Division       |    /   |
+| Remainder      |    %   |
+| Exponentiation |   **   |
 
 ```python
 number1 = int(input("Enter the first number "))
@@ -397,11 +397,11 @@ print ("The result of dividing the two numbers is ", result)
 
 result = number1 % number2
 
-print ("The result of dividing the two numbers is ", result)
+print ("The result of the remainder of the two numbers ", result)
 
 result = number1 ** number2
 
-print ("The result of multiplying the two numbers is ", result)
+print ("The result of multiplying the two numbers by the power is ", result)
 
 ```
 if we do input
@@ -413,7 +413,7 @@ if we do input
 then the result of the output is
 
 ```
-Result of addition both numbers are 105
+The result of adding the two numbers is 105
 The result of subtracting the two numbers is 95
 The result of multiplying the two numbers is 500
 The result of dividing the two numbers is 20.0
@@ -425,22 +425,22 @@ The result of multiplying the two numbers by the power is 10000000000
 
 This operator is used to store or assign operations.
 
-| Operators | Symbols |
-|-------------|--------|
-| Filling | = |
-| Addition | += |
-| Subtraction | -= |
-| Multiplication | *= |
-| Division | /= |
-| Remainder | %= |
-| Exponentiation | **= |
+| Operators      | Symbols |
+|----------------|---------|
+| Filling        |    =    |
+| Addition       |    +=   |
+| Subtraction    |    -=   |
+| Multiplication |    *=   |
+| Division       |    /=   |
+| Remainder      |    %=   |
+| Exponentiation |    **=  |
 
 example of the application of the above operator is
 
 ```python
-angka1 = int(input("Enter the first number "))
-angka1 += 5
-print (angka1)
+number1 = int(input("Enter the first number "))
+number1 += 5
+print (number1)
 ```
 if we do input
 
@@ -455,28 +455,28 @@ then the output result is
 the operator can be interpreted as
 
 ```
-angka1 = angka1 + 5
+number1 = number1 + 5
 ```
-which means the operator changes the initial value of angka1
+which means the operator changes the initial value of number1
 
 ### Comparison Operators
 
 This operator is used to compare data by producing a value of `TRUE` or `FALSE`
 
-| Operator | Symbol |
-|--------------------------|--------|
-| Greater | > |
-| Less | < |
-| Equal | == |
-| Not Equal | != |
-| Greater Equal | >= |
-| Less Than Equals | <= |
+| Operator         | Symbol |
+|------------------|--------|
+| Greater than     |   >    |
+| Less than        |   <    |
+| Equal            |   ==   |
+| Not Equal        |   !=   |
+| Greater Equal    |   >=   |
+| Less Than Equals |   <=   |
 
 Example of using comparison operators
 
 ```python
-angka1 = int(input("Enter the first number "))
-angka2 = int(input("Enter the second number "))result = number1 > number2
+number1 = int(input("Enter the first number "))
+number2 = int(input("Enter the second number "))result = number1 > number2
 print ("Is the first number greater than the second number? \n %r" % (result))
 
 result = number1 < number2
@@ -505,11 +505,11 @@ True
 
 ### Logical Operators
 
-| Operators | Symbols |
-|------------------|--------|
-| Logical AND | and |
-| Logical OR | or |
-| Negation/Reverse | not |
+| Operators        | Symbols |
+|------------------|---------|
+| Logical AND      |   and   |
+| Logical OR       |    or   |
+| Negation/Reverse |   not   |
 
 Example of using Logical Operators
 
@@ -542,37 +542,37 @@ True
 
 This operator is used to perform operations based on binary numbers.
 
-| Operator | Symbol |
-|--------------------------|--------|
-| AND | & |
-| OR | | |
-| XOR | ^ |
-| Negation/reverse | ~ |
-| Left Shift | << |
-| Right Shift | >> |
+| Operator         | Symbol |
+|------------------|--------|
+| AND              |   &    |
+| OR               |   |    |
+| XOR              |   ^    |
+| Negation/reverse |   ~    |
+| Left Shift       |   <<   |
+| Right Shift      |   >>   |
 
 Example of Using Operators in Code
 
 ```python
-angka1 = int(input("Enter the first number "))
-angka2 = int(input("Enter the second number "))
+number1 = int(input("Enter the first number "))
+number2 = int(input("Enter the second number "))
 
-hasil = angka1 & angka2
+hasil = number1 & number2
 print("The result of the AND operation is %s" % (hasil))
 
-hasil = angka1 | angka2
+hasil = number1 | number2
 print("The result of the OR operation is %s" % (result))
 
-hasil = angka1 ^ angka2
+hasil = number1 ^ number2
 print("The result of the XOR operation is %s" % (result))
 
-hasil = ~ angka2
+hasil = ~ number2
 print("The result of the Negation operation angka2 is %s" % (result))
 
-hasil = angka1 << angka2
+hasil = number1 << number2
 print("The result of the Left Shift operation is %s" % (result))
 
-hasil = angka1 >> angka2
+hasil = number1 >> number2
 print("The result of the Right Shift operation is %s" % (result))
 ```
 if we input numbers
@@ -595,4 +595,4 @@ The result of the Right Shift operation is 0
 
 ### Ternary Operator
 
-This operator is commonly used like a branch, the way to use it in other programming languages ​​is by using the question mark `?` and the colon `:`. While python does not have a ternary operator, therefore we can use IF/ELSE
+This operator is commonly used like a branch, the way to use it in other programming languages ​​is by using the question mark `?` and the colon `:`. While Python does not have a ternary operator, therefore we can use IF/ELSE
