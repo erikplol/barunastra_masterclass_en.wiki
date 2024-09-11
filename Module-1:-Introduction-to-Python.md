@@ -123,11 +123,11 @@ correct example:
 ```python
 ## if branching block
 if username == 'CSSMoRa':
-print("Welcome Admin")
+  print("Welcome Admin")
 
 ## for branching block
 for i in range(10):
-print i
+  print i
 ```
 there are several types of blocks in Python, namely
 * Branching Block
