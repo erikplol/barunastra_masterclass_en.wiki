@@ -1,7 +1,6 @@
 ## Table of Contents
 
 - [The Urgency of Python Programming Language](#the-urgency-of-python-programming-language)
-- [Installation on Windows](#installation-on-windows)
 - [Basic Python Rules](#basic-python-rules)
     + [Statement Writing](#statement-writing)
     + [String Writing](#string-writing)
@@ -57,7 +56,7 @@ This language is used for:
 ## Basic Python Rules
 Before we start coding there are some rules in the Python programming language that we need to pay attention to.
 
-### Writing Statements
+### Statement Writing
 A statement is an instruction or command sentence that the computer will execute.
 
 example:
@@ -76,7 +75,7 @@ day = "Monday"; year = 2024
 ```
 However, writing more than one statement in one line is not recommended, because it will be difficult to read.
 
-### Writing Strings
+### String Writing
 A string is a text or a collection of characters.
 Strings in programming are usually written wrapped in quotation marks.
 Can use single or double quotation marks.
@@ -94,7 +93,7 @@ title = """Learn Python Programming""
 month = '''February'''
 ```
 
-### Writing Case
+### Case Writing
 Case is a way of writing uppercase and lowercase letters in identifiers such as variables, functions, or file names.
 
 Writing syntax in Python is case-sensitive, meaning that uppercase and lowercase letters are considered different.
@@ -105,7 +104,7 @@ Title = 'Learn to Create Python Programs'
 ```
 in the example above `title` is considered different from `Title`
 
-### Writing Program Blocks
+### Program Block Writing
 A program block is a collection of several statements combined in one block.
 Writing program blocks must be indented (2x/4x spaces or tabs).
 
@@ -207,7 +206,7 @@ print(name)
 del(name)
 print(name)
 ```
-### Data type
+### Data Types
 How to fill in the variable value is determined by the data type, for example for text data type (string) it must be enclosed in quotation marks ("..."). While for numbers (integers) and booleans do not need to be enclosed in quotation marks.
 
 example:
@@ -362,7 +361,7 @@ The result of adding the two numbers is 3
 ## Operator
 Operators are symbols used to express an operation or data manipulation. There are 6 operators in python.
 
-### Arithmetic operators
+### Arithmetic Operators
 
 These operators are most often used in programming to perform basic operations or commonly called arithmetic operations.
 
